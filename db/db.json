@@ -1,0 +1,184 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      "image": "src/assets/img-1.jpg",
+      "caption": "Beautiful Mountain #Nature",
+      "likes": 120,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Wow! Amazing shot 😍"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Where is this place?"
+        }
+      ],
+      "timestamp": "2026-07-01T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "emma_watson",
+        "profile_pic": "src/assets/profile1.jpg"
+      },
+      "image": "src/assets/img-2.jpg",
+      "caption": "What a View",
+      "likes": 254,
+      "comments": [
+        {
+          "user": "john_doe",
+          "comment": "Looks wonderful!"
+        },
+        {
+          "user": "james",
+          "comment": "Needed one 😄"
+        }
+      ],
+      "timestamp": "2026-07-02T09:10:00Z"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "travel_king",
+        "profile_pic": "src/assets/profile3.jpg"
+      },
+      "image": "src/assets/img-3.jpg",
+      "caption": "Lost in the mountains 🏔️",
+      "likes": 892,
+      "comments": [
+        {
+          "user": "emma_watson",
+          "comment": "Beautiful view ❤️"
+        }
+      ],
+      "timestamp": "2026-07-03T11:45:00Z"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "foodie",
+        "profile_pic": "src/assets/profile4.jpg"
+      },
+      "image": "src/assets/img-4.jpg",
+      "caption": "Burger 🍔 with this view",
+      "likes": 543,
+      "comments": [
+        {
+          "user": "alex",
+          "comment": "spectacular "
+        },
+        {
+          "user": "john_doe",
+          "comment": "Where did you shot this?"
+        }
+      ],
+      "timestamp": "2026-07-03T17:00:00Z"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 105,
+        "username": "fitness_pro",
+        "profile_pic": "src/assets/profile5.jpg"
+      },
+      "image": "src/assets/img-5.jpg",
+      "caption": "After best trekking 💪",
+      "likes": 1100,
+      "comments": [
+        {
+          "user": "gym_bro",
+          "comment": "Let's go 🔥"
+        }
+      ],
+      "timestamp": "2026-07-04T08:15:00Z"
+    }
+  ],
+  "profile":{
+    "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile2.jpg"
+  },
+  "suggestions":[
+    {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      {
+        "id": 102,
+        "username": "emma_watson",
+        "profile_pic": "src/assets/profile1.jpg"
+      },
+      {
+        "id": 103,
+        "username": "travel_king",
+        "profile_pic": "src/assets/profile3.jpg"
+      },{
+        "id": 104,
+        "username": "foodie",
+        "profile_pic": "src/assets/profile4.jpg"
+      },
+      {
+        "id": 105,
+        "username": "fitness_pro",
+        "profile_pic": "src/assets/profile5.jpg"
+      }
+  ],
+  "story": [
+    {
+      "id": 1,
+      "user": {
+        "id": 101,
+        "username": "john_doe",
+        "profile_pic": "src/assets/profile2.jpg"
+      },
+      "image": "src/assets/s-1.jpg"
+    },
+    {
+      "id": 2,
+      "user": {
+        "id": 102,
+        "username": "emma_watson",
+        "profile_pic": "src/assets/profile1.jpg"
+      },
+      "image": "src/assets/s-2.jpg"
+    },
+    {
+      "id": 3,
+      "user": {
+        "id": 103,
+        "username": "travel_king",
+        "profile_pic": "src/assets/profile3.jpg"
+      },
+      "image": "src/assets/s-3.jpg"
+    },
+    {
+      "id": 4,
+      "user": {
+        "id": 104,
+        "username": "foodie",
+        "profile_pic": "src/assets/profile4.jpg"
+      },
+      "image": "src/assets/s-4.jpg"
+    },
+    {
+      "id": 5,
+      "user": {
+        "id": 105,
+        "username": "fitness_pro",
+        "profile_pic": "src/assets/profile5.jpg"
+      },
+      "image": "src/assets/s-5.jpg"
+    }
+  ]
+}
